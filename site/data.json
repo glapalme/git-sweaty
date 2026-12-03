@@ -10611,6 +10611,20 @@
       "subtype": "Run",
       "type": "Run",
       "year": 2026
+    },
+    {
+      "date": "2026-12-01",
+      "hour": 12,
+      "subtype": "Run",
+      "type": "Run",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-02",
+      "hour": 20,
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -23180,6 +23194,15 @@
           "distance": 9022.2,
           "elevation_gain": 15.0,
           "moving_time": 3320.0
+        },
+        "2026-12-01": {
+          "activity_ids": [
+            "21192170694"
+          ],
+          "count": 1,
+          "distance": 7735.1,
+          "elevation_gain": 13.0,
+          "moving_time": 2564.0
         }
       },
       "Swim": {
@@ -23781,6 +23804,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 1382.0
+        },
+        "2026-12-02": {
+          "activity_ids": [
+            "21209576831"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1524.0
         }
       },
       "Workout": {
@@ -24185,7 +24217,7 @@
       }
     }
   },
-  "generated_at": "2026-12-01T15:10:45.334342+00:00",
+  "generated_at": "2026-12-03T17:03:16.567046+00:00",
   "other_bucket": "OtherSports",
   "repo": "glapalme/git-sweaty",
   "source": "strava",
