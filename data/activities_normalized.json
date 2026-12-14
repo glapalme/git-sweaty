@@ -19836,5 +19836,18 @@
     "start_date_local": "2026-12-12T12:51:16Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-13",
+    "distance": 12009.3,
+    "elevation_gain": 19.0,
+    "id": "21336373854",
+    "moving_time": 4395.0,
+    "name": "Afternoon Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-13T14:41:25Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
